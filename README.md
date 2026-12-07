@@ -1,16 +1,23 @@
-## Hi there 👋
+## Hi, I'm Sujeet
 
-<!--
-**sujeetv-125/sujeetv-125** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+B.Tech Computer Science student (2027) focused on Python backend engineering and applied AI.
 
-Here are some ideas to get you started:
+I build backend APIs and practical AI applications, exploring RAG systems and agentic workflows.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Skills
+
+- **Languages & Frameworks:** Python, FastAPI, JavaScript, Node.js, Express
+- **Databases:** MongoDB, SQL
+- **DevOps:** Docker, Kubernetes, Linux
+- **AI & ML:** LangChain, ChromaDB, Mistral
+
+### Projects
+
+- [basic_rag_system](https://github.com/sujeetv-125/basic_rag_system) — Document Q&A using Streamlit, ChromaDB, and Mistral
+- [deep_research_agent](https://github.com/sujeetv-125/deep_research_agent) — Multi-stage research workflow using LangChain, Mistral, Tavily, and Streamlit
+- [devTinderv](https://github.com/sujeetv-125/devTinderv) — Developer networking/collaboration API using Node/Express/MongoDB
+- [DevSecOps-Netflix-Clone](https://github.com/sujeetv-125/DevSecOps-Netflix-Clone) — Learning project exploring CI/CD and DevSecOps tooling
+
+### Currently learning
+
+Backend systems, applied AI, and DevOps.
