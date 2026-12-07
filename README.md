@@ -1,23 +1,38 @@
-## Hi, I'm Sujeet
+# Sujeet
 
-B.Tech Computer Science student (2027) focused on Python backend engineering and applied AI.
+**Computer Science student (2027) | Backend Engineering | Applied AI**
 
-I build backend APIs and practical AI applications, exploring RAG systems and agentic workflows.
+I build backend systems and practical AI applications, with a focus on Python, APIs, retrieval-augmented generation, and developer tooling. I enjoy understanding how systems work end to end—from API design and data storage to containers and deployment.
 
-### Skills
+## Focus areas
 
-- **Languages & Frameworks:** Python, FastAPI, JavaScript, Node.js, Express
-- **Databases:** MongoDB, SQL
-- **DevOps:** Docker, Kubernetes, Linux
-- **AI & ML:** LangChain, ChromaDB, Mistral
+- **Backend:** Python, FastAPI, Node.js, Express, REST APIs
+- **Data:** SQL, PostgreSQL, MongoDB, ChromaDB
+- **AI:** LLM applications, RAG, embeddings, LangChain, Mistral
+- **DevOps:** Docker, Kubernetes, Linux, Terraform, CI/CD
+- **Languages:** Python, JavaScript, SQL, Bash
 
-### Projects
+## Featured projects
 
-- [basic_rag_system](https://github.com/sujeetv-125/basic_rag_system) — Document Q&A using Streamlit, ChromaDB, and Mistral
-- [deep_research_agent](https://github.com/sujeetv-125/deep_research_agent) — Multi-stage research workflow using LangChain, Mistral, Tavily, and Streamlit
-- [devTinderv](https://github.com/sujeetv-125/devTinderv) — Developer networking/collaboration API using Node/Express/MongoDB
-- [DevSecOps-Netflix-Clone](https://github.com/sujeetv-125/DevSecOps-Netflix-Clone) — Learning project exploring CI/CD and DevSecOps tooling
+| Project | What it explores |
+| --- | --- |
+| [DevBridge](https://github.com/sujeetv-125/devTinderv) | Collaboration-first developer networking API with explainable matching, authentication, and MongoDB |
+| [Deep Research Agent](https://github.com/sujeetv-125/deep_research_agent) | Multi-stage research workflow using LangChain, Mistral, Tavily, and Streamlit |
+| [Document Q&A / RAG](https://github.com/sujeetv-125/basic_rag_system) | Document question-answering with ChromaDB and Mistral |
+| [URL Shortener](https://github.com/sujeetv-125/url-shortener) | Containerized FastAPI and Redis application |
+| [Django Docker Project](https://github.com/sujeetv-125/django-docker-project) | Django, PostgreSQL, Redis, Nginx, Docker Compose, and CI/CD |
 
-### Currently learning
+## Currently working on
 
-Backend systems, applied AI, and DevOps.
+- Building stronger backend projects with FastAPI and Python
+- Improving RAG and agentic application design
+- Learning production-minded DevOps and cloud deployment practices
+
+## Connect
+
+- [GitHub](https://github.com/sujeetv-125)
+- [X](https://x.com/stv595512)
+
+---
+
+*I value clear code, useful documentation, and learning by building.*
