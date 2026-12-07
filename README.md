@@ -21,6 +21,7 @@ I build backend systems and practical AI applications, with a focus on Python, A
 | [Document Q&A / RAG](https://github.com/sujeetv-125/basic_rag_system) | Document question-answering with ChromaDB and Mistral |
 | [URL Shortener](https://github.com/sujeetv-125/url-shortener) | Containerized FastAPI and Redis application |
 | [Django Docker Project](https://github.com/sujeetv-125/django-docker-project) | Django, PostgreSQL, Redis, Nginx, Docker Compose, and CI/CD |
+| [DevSecOps Netflix Pipeline](https://github.com/sujeetv-125/DevSecOps-Netflix-Clone) | Jenkins CI/CD with SonarQube, OWASP Dependency-Check, Trivy, Docker, and Kubernetes |
 
 ## Currently working on
 
